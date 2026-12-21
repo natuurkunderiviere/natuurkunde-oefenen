@@ -1,0 +1,31 @@
+Natuurkunde oefenen R. Rivière - testverslag conceptversie
+21 december 2026
+
+UITGEVOERD
+1. Korte kennistrainer: alle 42 vragen in Chromium doorlopen met modelantwoorden; 42/42 goed. Begripsvragen werden door de gesimuleerde leerling zelf als goed beoordeeld.
+2. Lange kennistrainer: alle 42 vragen tweemaal doorlopen; voltooiing geslaagd.
+3. Formules: 100 gerichte testgevallen, inclusief verkeerde symbolen, rekenvolgorde, procenten, subscripts en warmtebalans, geslaagd.
+4. Voorvoegseltester: 10/10 correcte en 0/10 lege antwoorden, standaard en uitgebreid, op 375 en 1280 pixels getest.
+5. Omrekenaar: 10/10 correcte antwoorden op beide breedtes getest, plus enkele grensgevallen.
+6. Origineel tijdtrappetje van Remi opgenomen, zonder kleuren of handschrift te vervangen.
+7. Navigatie, afbeeldingen laden en geen horizontale overloop in geteste Chromium-weergaven.
+
+NOG NIET AFGEROND
+- Oorspronkelijk voorvoegseltrappetje van Remi ontbreekt nog; tijdelijk grafisch ontwerp blijft staan.
+- YouTube-video's zijn niet beeld voor beeld gecontroleerd en externe links niet volledig geverifieerd.
+- Repositoryrechten, GitHub-accountbeveiliging en online GitHub Pages-publicatie zijn niet gecontroleerd.
+- Geen uitgebreide test op Safari/iOS, Firefox of echte leerlingtoestellen.
+- Begripsvragen gebruiken leerling-zelfbeoordeling, dus geen objectieve automatische toets.
+- Niet alle mogelijke invoer, zeer extreme getallen en wetenschappelijke notatievarianten zijn getest.
+- Het modelantwoord over maandlengte gebruikt een gemiddelde; echte maanden hebben 28-31 dagen.
+
+PUBLICATIE
+De online website is NIET gewijzigd. Plaats alle bestanden uit het ZIP-pakket samen in de hoofdmap van de GitHub-repository. Bewaar de oude versie als herstelpunt.
+
+VORMGEVINGSRONDE 21 DECEMBER 2026
+- Startpagina opnieuw ingedeeld met duidelijke tegels voor beide trainers, omrekenaar en voorvoegseltester.
+- Kleurpalet: donkerblauw, geel, groen en paars, aansluitend op Remi's tijdtrappetje.
+- Rustigere navigatie, grotere knoppen, beter leesbare vragen en resultaten.
+- Jouw originele handgeschreven tijdtrappetje behouden; tijdelijk voorvoegselontwerp blijft herkenbaar als vervangbaar.
+- Browsertests na vormgevingswijzigingen: korte trainer 42/42, lange trainer alle 42 tweemaal goed; omrekenaar 10/10 en voorvoegseltester 10/10 op 375 en 1280 px.
+- Geen horizontale overloop of JavaScript-fouten in uitgevoerde tests.

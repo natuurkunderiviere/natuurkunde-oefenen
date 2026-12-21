@@ -1,0 +1,46 @@
+:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;padding:18px;font:17px system-ui,Arial,sans-serif;background:#eaf1f8;color:#18354c}main{max-width:850px;margin:auto;padding:clamp(16px,4vw,32px);border-radius:18px;background:#fff;box-shadow:0 8px 25px #2233}h1{color:#076899;margin:0}p{line-height:1.5}a{color:#076899}nav{margin:12px 0 20px}nav a{margin-right:16px}section{background:#f0f5fa;border-radius:12px;padding:18px;margin:16px 0}.hide{display:none!important}label{display:block;font-weight:650;margin:12px 0 6px}select,input,textarea{font:inherit;width:100%;padding:10px;border:2px solid #829cb0;border-radius:8px;background:inherit;color:inherit}textarea{min-height:85px}button{font:inherit;border:0;border-radius:9px;padding:10px 14px;background:#076899;color:white;cursor:pointer;margin:6px 6px 6px 0}button.secondary{background:#465e75}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid orange}progress{width:100%;height:20px}.bar{display:flex;flex-wrap:wrap}.bar button{min-width:42px}.answer{padding:14px;border-left:5px solid #147547;background:#e7f5ed;white-space:pre-wrap}.wrong{background:#fff0eb;border-color:#b83c26}article{border-bottom:1px solid #aabac8;padding:8px 0;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.wide{grid-column:1/-1}.card{display:block;background:#e0efff;padding:16px;border-radius:9px;margin:10px 0;font-weight:bold}.muted{color:#526779}small{display:block;margin-top:18px}@media(max-width:520px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}}@media(prefers-color-scheme:dark){body{background:#142434;color:#f3f6fa}main{background:#263a4d}h1,a{color:#9bd8ff}section{background:#354e64}.answer{background:#194e3a}.wrong{background:#67382f}.card{background:#234f74}.muted{color:#c4d2df}}
+
+/* R. Riviere: herkenbare geel-groen-paarse leskleuren */
+:root{color-scheme:light;--ink:#19364e;--blue:#124a72;--blue2:#08739c;--green:#20794d;--purple:#7842a5;--yellow:#f5d66d;--paper:#fff;--soft:#f2f6fa}
+body{background:linear-gradient(155deg,#dce9f2 0%,#f4f7fb 60%,#e5f0eb 100%);color:var(--ink);min-height:100vh;padding:clamp(10px,2vw,28px)}
+main{max-width:1000px;border:1px solid #d4e1eb;border-radius:22px;box-shadow:0 14px 45px #173c5820;padding:clamp(16px,3.4vw,38px)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 25px;padding-bottom:14px;border-bottom:1px solid #d9e5ee}
+nav a{display:inline-flex;align-items:center;margin:0;background:#e8f1f8;border-radius:999px;padding:8px 13px;text-decoration:none;color:#124a72;font-size:.88rem;font-weight:700}
+nav a:hover,nav a:focus-visible{background:#d4e9f5;text-decoration:underline}
+h1{color:#124a72;font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.18;letter-spacing:-.025em}
+h2{font-size:clamp(1.2rem,2.4vw,1.6rem);color:#183b54;margin-top:0}
+h3{color:#214761}
+section{background:var(--soft);border:1px solid #e0e9f0;border-radius:16px;padding:clamp(16px,2.5vw,24px);margin:18px 0}
+button{background:var(--blue2);font-weight:700;min-height:44px;box-shadow:0 2px 0 #0c4a68}
+button:hover{background:#075d80}button.secondary{background:#51677d}button.secondary:hover{background:#3c5166}
+button:disabled{opacity:.6;cursor:not-allowed}
+select,input,textarea{background:#fff;color:#17364c;border:2px solid #9ab4c7;min-height:44px;max-width:100%}
+input[type=checkbox]{min-height:0;accent-color:#197b51;transform:scale(1.1);margin-right:6px}
+label{color:#21435d}
+progress{accent-color:var(--green);border-radius:99px;overflow:hidden;height:16px}
+#question{background:#fff;border-left:6px solid var(--yellow);padding:18px;border-radius:10px;line-height:1.4}
+#status{font-weight:750;color:#165d49}
+.answer{background:#e7f5e9;border-color:var(--green);border-radius:9px;color:#164b31}.wrong{background:#fff0e9;border-color:#b84b35;color:#683222}
+.card{position:relative;display:flex;align-items:center;min-height:80px;padding:18px 48px 18px 18px;background:#fff;border:1px solid #d7e5ef;border-left:6px solid var(--blue2);border-radius:13px;color:#173e5d;text-decoration:none;box-shadow:0 3px 12px #2047600b;transition:background .15s,transform .15s}
+.card::after{content:'›';position:absolute;right:18px;font-size:1.7rem;color:#176e9b}
+.card:hover,.card:focus-visible{background:#edf8ff;transform:translateY(-1px)}
+.card.green{border-left-color:var(--green)}.card.purple{border-left-color:var(--purple)}.card.yellow{border-left-color:#e7b632}
+.home-hero{background:#124a72;color:#fff;border-radius:18px;padding:clamp(24px,4vw,42px);position:relative;overflow:hidden}
+.home-hero::before{content:'';position:absolute;right:-70px;top:-85px;width:240px;height:240px;border:34px solid #8fd2ad40;border-radius:50%;pointer-events:none}
+.home-hero h1{color:#fff;position:relative}.home-hero p{color:#e9f3f8;position:relative;max-width:600px}
+.signature{font-weight:750;color:#f7d76c;letter-spacing:.02em}
+.home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.home-grid section{margin:0}.home-grid .card{min-height:88px}
+.tag{display:inline-block;background:#fff2c6;color:#6c500b;font-size:.78rem;font-weight:800;border-radius:99px;padding:5px 10px;margin-bottom:12px}
+.small-note{border-left:4px solid var(--yellow);padding:10px 14px;background:#fff9e7;border-radius:6px}
+.ladder-image{border:1px solid #d5e3ed}
+#topics label{display:flex;align-items:center;background:#fff;border-radius:8px;padding:7px 9px;border:1px solid #dbe5ec}
+#topics{gap:7px!important}
+.task{background:#fff;border:1px solid #dce7ef!important;border-radius:10px;padding:13px!important;margin:10px 0}
+.task label{font-weight:700}
+small{line-height:1.5;color:#526779}
+@media(max-width:650px){.home-grid{grid-template-columns:1fr}main{border-radius:14px}nav{gap:6px}nav a{padding:8px 10px;font-size:.8rem}.card{min-height:66px}.home-hero{padding:23px}section{margin:13px 0}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+
+.learning-note{background:#fff3c9;color:#243748;border-left:5px solid #e4ae23;border-radius:9px;padding:13px 16px;line-height:1.5;margin:16px 0!important}
+.home-hero .learning-note,.home-hero .learning-note strong{color:#243748!important}

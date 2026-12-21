@@ -1,0 +1,58 @@
+Natuurkunde oefenen R. Rivière - conceptversie
+
+Inhoud: index.html, kort.html, lang.html, omrekenaar-prototype.html, engine.js, trainer.js, omrekenaar.js, style.css.
+Alle bestanden moeten samen in dezelfde GitHub-repositorymap worden geplaatst.
+
+BELANGRIJK
+- Dit pakket is een nieuwe conceptversie op basis van de broncode uit het gesprek.
+- De JavaScript-syntax en 20 geautomatiseerde inhoudelijke controlepunten zijn getest met Node.js.
+- Een volledige browsertest (inclusief mobiel, toegankelijkheid en doorklikken) is NIET uitgevoerd.
+- Externe YouTube-links en GitHub-rechten zijn NIET live geverifieerd.
+- Nog niet publiceren als definitieve, volledig gevalideerde leerlingversie.
+
+AANPASSINGEN
+- Eén gedeelde vragenlijst met 42 energievragen en een gezamenlijke formulecontrole.
+- Begripsvragen: leerling vergelijkt eigen antwoord met model en beoordeelt zichzelf eerlijk.
+- Lange trainer: twee goede antwoorden, fout wist voortgang niet, waar mogelijk vijf andere vragen tussen herhalingen.
+- Voortgang wordt lokaal opgeslagen, korte trainer met score en antwoordoverzicht.
+- Omrekenaar met twaalf categorieën, keuze van onderwerpen, tien oefeningen en score.
+- Uitleg over standaardvoorvoegsels, tijd en verschil tussen 2:30 en 2,30 uur.
+
+NOG OPEN
+- Browser- en mobiele tests en externe links.
+- Beoordeling van alle mogelijke formulevarianten en begripsantwoorden blijft begrensd.
+- De zelfbeoordeling van begripsvragen is bewust geen objectieve automatische toets.
+- Voorvoegsels standaard/uitgebreid zijn een eerste selectie, niet een complete groothedenmatrix zoals iNaSk.
+- Het ontwerp van de trappetjes is nog tekstueel, niet grafisch.
+- Alleen de oorspronkelijke twee YouTube-verwijzingen zijn opgenomen.
+- Controle van GitHub-beveiliging vereist inzage in repository-instellingen door eigenaar.
+
+BROWSERTESTS UITGEVOERD
+- Chromium headless op 390 en 1280 px: alle vier pagina's openen zonder JavaScript-fout of horizontale overloop.
+- Korte toets: categorie Symbolen volledig doorlopen, 12/12 goed.
+- Lange trainer: categorie Symbolen volledig doorlopen, 12 vragen tweemaal goed.
+- Omrekenaar: tien vragen gegenereerd en nagekeken; ongeldige invoer en -300 °C afgehandeld.
+- Hervatten van onderbroken korte en lange trainer getest.
+- Dit zijn representatieve geautomatiseerde browsertests, geen bewijs dat elke denkbare invoer of browser goed werkt.
+
+BEGRIPSVRAGENCONTROLE
+- Alle zes modelantwoorden inhoudelijk nagelopen; warmtecapaciteit expliciet gemaakt voor opwarmen en afkoelen.
+- Korte trainer: zes begripsvragen met modelantwoorden doorlopen en zelf als goed beoordeeld.
+- Lange trainer: zes begripsvragen tweemaal goed, voltooiing bevestigd.
+- Bij begripsvragen is zelfbeoordeling verplicht voordat een leerling verdergaat; de score noemt dit niet langer 'automatisch goed'.
+- Let op: dit is zelfbeoordeling, geen betrouwbare automatische semantische beoordeling. De leerling moet eerlijk vergelijken.
+
+VOORVOEGSELTESTER
+- Nieuw: voorvoegsels.html + voorvoegsels.js, via startpagina en omrekenaar bereikbaar.
+- 13 grootheden, tien vragen, selecteerbare onderwerpen, standaard (milli tot kilo) en uitgebreid (micro/nano).
+- Lengte, oppervlakte en kubieke inhoud rekenen met exponent 1, 2 en 3.
+- Komma/punt en wetenschappelijke e-notatie worden herkend.
+- Chromium tests op 375 en 1280 pixels: juiste antwoorden 10/10, lege antwoorden 0/10, selectie en nieuwe rondes geslaagd.
+- Dit is een afzonderlijke prefixoefening, geen volledige iNaSk-reconstructie.
+
+GRAFISCHE TRAPPETJES
+- Een gekleurde zevenstapsillustratie met labels kilo, hecto, deca, basis, deci, centi, milli is toegevoegd.
+- Tijdtrappetje met week, dag, uur, minuut, seconde en factoren 7, 24, 60, 60.
+- 2:30 uur en 2,30 uur worden expliciet onderscheiden.
+- De afbeelding en lay-out zijn in Chromium op 375 en 1280 pixels gecontroleerd; geen horizontale overloop.
+- Visual in this file was generated with Microsoft Copilot.
