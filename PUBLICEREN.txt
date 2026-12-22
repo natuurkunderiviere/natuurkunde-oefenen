@@ -1,0 +1,11 @@
+NATUURKUNDE OEFENEN - WEBSITEPAKKET
+
+1. Download en pak de ZIP uit.
+2. Open je GitHub repository natuurkunderiviere/natuurkunde-oefenen.
+3. Upload ALLE bestanden uit de ZIP naar de hoofdmap, met dezelfde bestandsnamen.
+4. Commit changes. Wacht tot GitHub Pages de site heeft gepubliceerd.
+5. Open de website en probeer alle vier de oefenonderdelen.
+
+Cloudflare-code staat op alle vijf HTML-paginas. Bezoeken en paginaweergaven verschijnen alleen als Cloudflare de beacon werkelijk ontvangt; dit is nog niet live bevestigd.
+Scores en leerpunten blijven lokaal in de browser. Er is GEEN centrale registratie van afgeronde oefenrondes of gemiddelde scores van alle leerlingen.
+Het automatisch beoordelen van vrije begripsantwoorden blijft deels zelfcontrole. Controleer de inhoud met eigen lesmateriaal voordat je de site als toets inzet.
